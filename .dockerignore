@@ -1,0 +1,10 @@
+Email Outreach Assistant/
+users/
+feedback.json
+style_guide.json
+.env
+.env.example
+__pycache__/
+*.pyc
+.git/
+README.md
